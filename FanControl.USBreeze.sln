@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FanControl.USBreezePlugin", "FanControl.USBreeze\FanControl.USBreezePlugin.csproj", "{72E9C817-CF3A-4245-B965-1083F29006DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{72E9C817-CF3A-4245-B965-1083F29006DC}.Debug|Any CPU.ActiveCfg = Release|Any CPU
+		{72E9C817-CF3A-4245-B965-1083F29006DC}.Debug|Any CPU.Build.0 = Release|Any CPU
+		{72E9C817-CF3A-4245-B965-1083F29006DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72E9C817-CF3A-4245-B965-1083F29006DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A260E5D-8AAA-4B8A-AF1F-DAB5DE888A2C}
+	EndGlobalSection
+EndGlobal
